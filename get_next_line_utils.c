@@ -6,7 +6,7 @@
 /*   By: saerramd <saerramd@student.1337.ma>        +#+  +:+       +#+        */
 /*                                                +#+#+#+#+#+   +#+           */
 /*   Created: 2026/12/01 15:25:26 by saerramd          #+#    #+#             */
-/*   Updated: 2026/12/28 14:34:48 by saerramd         ###   ########.fr       */
+/*   Updated: 2026/12/30 11:18:57 by saerramd         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -32,7 +32,7 @@ char	*ft_strdup(const char *s)
 	i = 0;
 	p = malloc(ft_strlen(s) + 1);
 	if (!p)
-		return (NULL);	
+		return (NULL);
 	while (s[i])
 	{
 		p[i] = s[i];
@@ -43,7 +43,7 @@ char	*ft_strdup(const char *s)
 	{
 		free(p);
 		p = NULL;
-		return NULL;
+		return (NULL);
 	}
 	return (p);
 }
